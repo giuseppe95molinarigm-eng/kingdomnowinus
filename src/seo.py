@@ -1,67 +1,63 @@
 KW = {
  'en': [
-  ("identity in christ who i am in christ new creation","Identity in Christ (core theme, Ch. 3)"),
-  ("walking in the power of the holy spirit daily","Power of God / Spirit-filled living"),
-  ("spiritual warfare freedom from fear condemnation","Freedom chapters (Ch. 5–7)"),
-  ("renewing the mind christian spiritual growth","Carnal mind vs. mind of Christ (Ch. 4)"),
-  ("spiritual gifts prophecy and words of knowledge","Spiritual gifts (Ch. 8–9)"),
-  ("divine healing kingdom of god supernatural power","Healing and the Kingdom (Ch. 10)"),
-  ("discipleship book for new believers bible study","Audience: new believers, small groups"),
+  ("identity in christ who i am in christ new creation","Main theme of the book (ch. 3)"),
+  ("walking in the power of the holy spirit daily","Walking in God's power"),
+  ("spiritual warfare freedom from fear condemnation","Ch. 5 to 7"),
+  ("renewing the mind christian spiritual growth","Ch. 4"),
+  ("spiritual gifts prophecy and words of knowledge","Ch. 8 and 9"),
+  ("divine healing kingdom of god supernatural power","Ch. 10"),
+  ("discipleship book for new believers bible study","Who the book is for"),
  ],
  'es': [
-  ("identidad en cristo quien soy nueva criatura","Identidad en Cristo (tema central, cap. 3)"),
-  ("caminar en el poder del espiritu santo","Poder de Dios / vida llena del Espíritu"),
-  ("guerra espiritual libertad del miedo y condenacion","Capítulos de libertad (cap. 5–7)"),
-  ("renovar la mente de cristo vida cristiana","Mente carnal vs. mente de Cristo (cap. 4)"),
-  ("dones espirituales profecia palabra de ciencia","Dones espirituales (cap. 8–9)"),
-  ("sanidad divina reino de dios poder sobrenatural","La sanidad y el Reino (cap. 10)"),
-  ("libro cristiano en español crecimiento espiritual","Audiencia hispana / crecimiento espiritual"),
+  ("identidad en cristo quien soy nueva criatura","Main theme of the book (ch. 3)"),
+  ("caminar en el poder del espiritu santo","Walking in God's power"),
+  ("guerra espiritual libertad del miedo y condenacion","Ch. 5 to 7"),
+  ("renovar la mente de cristo vida cristiana","Ch. 4"),
+  ("dones espirituales profecia palabra de ciencia","Ch. 8 and 9"),
+  ("sanidad divina reino de dios poder sobrenatural","Ch. 10"),
+  ("libro cristiano en español crecimiento espiritual","Spanish-speaking readers"),
  ],
 }
 CATS = {
  'en': [
-  ("Christian Books &amp; Bibles › Christian Living › Spiritual Growth","Primary match for readers looking to grow, break through and live in victory, the core promise of the book."),
-  ("Christian Books &amp; Bibles › Christian Living › Spiritual Warfare","Matches the freedom chapters (spiritual attacks, the flesh) and a highly engaged reader base."),
-  ("Christian Books &amp; Bibles › Theology › Pneumatology","The Holy Spirit category: spiritual gifts, prophecy, words of knowledge and healing (Ch. 8–10)."),
+  ("Christian Books &amp; Bibles › Christian Living › Spiritual Growth","The closest match to what the book is about. This is where most readers of books like yours browse."),
+  ("Christian Books &amp; Bibles › Christian Living › Spiritual Warfare","Fits chapters 5 to 7, on spiritual attacks and the flesh."),
+  ("Christian Books &amp; Bibles › Theology › Pneumatology","This is the Holy Spirit category. It suits chapters 8 to 10 on gifts, prophecy and healing."),
  ],
  'alt_en': ["Christian Living › Personal Growth","Christian Living › Discipleship","Christian Living › Inspirational"],
 }
 CATS['es']=CATS['en']; CATS['alt_es']=CATS['alt_en']
 
 DESC = {
-'en': """<b>Stop living from Adam’s limits. Start living from Christ’s victory.</b>
-<p>Do you know Jesus, yet your Christian life still feels stuck: the same fears, the same struggles, the same prayers that seem to go nowhere? You are not alone, and you were not made to live this way.</p>
-<p>In <i>The Kingdom Perspective</i>, Cameron Garner shows you what really changed the moment you were born again: you were taken <b>out of Adam and placed into Christ</b>. When you learn to see yourself, your circumstances and your enemy from the Kingdom’s point of view, everything changes: how you think, how you pray and how you live.</p>
-<p>Written in a simple, practical, Scripture-centered style, this book will help you:</p>
+'en': """<b>You were taken out of Adam and placed into Christ. Do you know what that means for your everyday life?</b>
+<p>Many Christians love God but still feel stuck, dealing with the same fears, the same habits and the same unanswered questions year after year. In <i>The Kingdom Perspective</i>, Cameron Garner explains what really happened when you were born again, and what changes when you start looking at your life, your problems and the enemy from God's point of view.</p>
+<p>The book is short, practical and full of Scripture. In it you will learn:</p>
 <ul>
-<li><b>Discover your true identity in Christ</b> and stop living from guilt, fear and condemnation</li>
-<li><b>Renew your mind</b>, moving from the carnal mind to the mind of Christ</li>
-<li><b>Walk free from spiritual attacks</b> and from the pull of the flesh</li>
-<li><b>Find a clear answer to “What is God controlling?”</b> and understand the authority He has given you</li>
-<li><b>Grow in spiritual gifts</b>, including prophecy and words of knowledge</li>
-<li><b>Pray for the sick with confidence</b> and see healing as part of the Kingdom</li>
-<li><b>Walk out the Kingdom every day</b> through practical, step-by-step application</li>
+<li>who you are in Christ, and how to stop living under guilt, fear and condemnation</li>
+<li>the difference between the carnal mind and the mind of Christ</li>
+<li>how to deal with direct spiritual attacks and with the pull of the flesh</li>
+<li>what the Bible says about what God is controlling, and the authority He has given you</li>
+<li>how spiritual gifts work, including prophecy and words of knowledge</li>
+<li>where healing fits in the Kingdom, and how to pray for the sick</li>
+<li>simple ways to live out the Kingdom day to day</li>
 </ul>
-<p>Whether you are a new believer, have walked with God for years, or lead a small group or ministry, <i>The Kingdom Perspective</i> will help you move from knowing about God’s power to walking in it.</p>
-<p><b>Your identity is settled. Your freedom is purchased. The Kingdom is now.</b></p>
-<p>Get your copy today and start living from the Kingdom perspective.</p>
+<p>It's written for new believers as well as for people who have been in church for years, and it works well for small groups and Bible studies.</p>
+<p>If you want to see God's power at work in your life, and not just read about it, this book is a good place to start.</p>
 <p><i>Also available in Spanish: La Perspectiva del Reino: Fuera de Adán y dentro de Cristo.</i></p>""",
-'es': """<b>Deja de vivir desde las limitaciones de Adán. Comienza a vivir desde la victoria de Cristo.</b>
-<p>¿Conoces a Jesús, pero tu vida cristiana se siente estancada: los mismos miedos, las mismas luchas, las mismas oraciones que parecen no llegar a ninguna parte? No estás solo, y no fuiste creado para vivir así.</p>
-<p>En <i>La Perspectiva del Reino</i>, Cameron Garner te muestra lo que realmente cambió el día en que naciste de nuevo: fuiste sacado <b>de Adán y puesto en Cristo</b>. Cuando aprendes a verte a ti mismo, tus circunstancias y al enemigo desde la perspectiva del Reino, todo cambia: tu manera de pensar, de orar y de vivir.</p>
-<p>Con un estilo sencillo, práctico y centrado en la Palabra, este libro te ayudará a:</p>
+'es': """<b>Fuiste sacado de Adán y puesto en Cristo. ¿Sabes lo que eso significa para tu vida diaria?</b>
+<p>Muchos cristianos aman a Dios pero se sienten estancados, luchando con los mismos miedos, los mismos hábitos y las mismas preguntas año tras año. En <i>La Perspectiva del Reino</i>, Cameron Garner explica lo que realmente ocurrió cuando naciste de nuevo y lo que cambia cuando empiezas a ver tu vida, tus problemas y al enemigo desde el punto de vista de Dios.</p>
+<p>Es un libro breve, práctico y lleno de la Palabra. En él aprenderás:</p>
 <ul>
-<li><b>Descubrir tu verdadera identidad en Cristo</b> y dejar de vivir en culpa, miedo y condenación</li>
-<li><b>Renovar tu mente</b>, pasando de la mente carnal a la mente de Cristo</li>
-<li><b>Caminar libre de los ataques espirituales</b> y del dominio de la carne</li>
-<li><b>Responder a la pregunta “¿Qué está controlando Dios?”</b> y entender la autoridad que Él te ha dado</li>
-<li><b>Crecer en los dones espirituales</b>, incluyendo la profecía y las palabras de ciencia</li>
-<li><b>Orar por los enfermos con confianza</b> y entender la sanidad como parte del Reino</li>
-<li><b>Vivir el Reino cada día</b> con pasos prácticos y fáciles de aplicar</li>
+<li>quién eres en Cristo y cómo dejar de vivir bajo la culpa, el miedo y la condenación</li>
+<li>la diferencia entre la mente carnal y la mente de Cristo</li>
+<li>cómo enfrentar los ataques espirituales directos y el dominio de la carne</li>
+<li>lo que dice la Biblia sobre qué está controlando Dios y la autoridad que te ha dado</li>
+<li>cómo funcionan los dones espirituales, incluyendo la profecía y las palabras de ciencia</li>
+<li>qué lugar tiene la sanidad en el Reino y cómo orar por los enfermos</li>
+<li>maneras sencillas de vivir el Reino en el día a día</li>
 </ul>
-<p>Ya seas un creyente nuevo, lleves años caminando con Dios o dirijas un grupo pequeño o un ministerio, <i>La Perspectiva del Reino</i> te ayudará a pasar de saber acerca del poder de Dios a caminar en él.</p>
-<p><b>Tu identidad está establecida. Tu libertad ya fue comprada. El Reino es ahora.</b></p>
-<p>Consigue tu ejemplar hoy y comienza a vivir desde la perspectiva del Reino.</p>
+<p>Está escrito tanto para nuevos creyentes como para quienes llevan años en la iglesia, y funciona muy bien en grupos pequeños y estudios bíblicos.</p>
+<p>Si quieres ver el poder de Dios obrar en tu vida, y no solo leer sobre él, este libro es un buen punto de partida.</p>
 <p><i>También disponible en inglés: The Kingdom Perspective: Out of Adam and into Christ.</i></p>""",
 }
 if __name__=='__main__':
