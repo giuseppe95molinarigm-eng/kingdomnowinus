@@ -12,7 +12,7 @@ CSS=FONTS+f"""
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{font-family:Mont;color:#1d1d1f;font-size:10.5pt;line-height:1.5}}
 .pg{{width:8.5in;height:11in;position:relative;overflow:hidden;page-break-after:always;padding:1.15in .7in .75in}}
-.top{{position:absolute;left:0;right:0;top:0;height:.72in;background:#0b0b0b;display:flex;align-items:center;justify-content:space-between;padding:0 .7in}}
+.top{{position:absolute;left:0;right:0;top:0;height:.72in;background:#000;display:flex;align-items:center;justify-content:space-between;padding:0 .7in}}
 .top img{{height:.3in}} .top span{{color:#bbb;font-size:8pt;letter-spacing:2px;text-transform:uppercase}}
 .top:after{{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:{OR}}}
 .foot{{position:absolute;left:.7in;right:.7in;bottom:.35in;display:flex;justify-content:space-between;font-size:7.5pt;color:#888;border-top:1px solid #e5e5e5;padding-top:6px}}
@@ -22,7 +22,7 @@ h2{{font-size:12.5pt;font-weight:800;margin:18px 0 8px;display:flex;align-items:
 h2:before{{content:"";width:5px;height:16px;background:{OR};border-radius:2px}}
 .tag{{display:inline-block;background:{OR};color:#fff;font-weight:700;font-size:7.5pt;letter-spacing:1.5px;padding:3px 9px;border-radius:20px;text-transform:uppercase;margin-bottom:10px}}
 table{{width:100%;border-collapse:collapse;font-size:9.5pt}}
-th{{background:#0b0b0b;color:#fff;text-align:left;padding:7px 9px;font-weight:700;font-size:8.5pt;letter-spacing:.5px}}
+th{{background:#000;color:#fff;text-align:left;padding:7px 9px;font-weight:700;font-size:8.5pt;letter-spacing:.5px}}
 td{{padding:5px 9px;border-bottom:1px solid #ececec;vertical-align:top}}
 tr:nth-child(even) td{{background:#faf7f2}}
 .mono{{font-family:'DejaVu Sans Mono',monospace;font-size:8.6pt}}
@@ -45,16 +45,15 @@ def page(body,section=''):
     n[0]+=1
     pages.append(f'<div class=pg><div class=top><img src="{A}logo.jpg"><span>{section}</span></div>{body}<div class=foot><span>Elite Publishing · KDP SEO &amp; A+ Content Delivery · Order #948368352</span><span>{n[0]+1}</span></div></div>')
 
-cover=f"""<div class=pg style="background:#0b0b0b;color:#fff;padding:0">
-<div style="position:absolute;inset:0;background:radial-gradient(circle at 80% 30%,rgba(235,133,21,.22),transparent 55%)"></div>
+cover=f"""<div class=pg style="background:#000;color:#fff;padding:0">
+<div style="position:absolute;inset:0;background:radial-gradient(circle at 88% 18%,rgba(235,133,21,.22),transparent 38%)"></div>
 <div style="position:absolute;left:.8in;top:.8in"><img src="{A}logo.jpg" style="height:.55in"></div>
 <div style="position:absolute;left:.8in;top:2.3in;width:6.9in">
 <div style="color:{OR};font-weight:700;letter-spacing:4px;font-size:10pt">DELIVERY REPORT</div>
 <div style="font-size:34pt;font-weight:800;line-height:1.1;margin:14px 0 16px">Amazon KDP SEO<br>Optimization &amp;<br>A+ Content</div>
 <div style="width:70px;height:4px;background:{OR};margin-bottom:18px"></div>
 <div style="font-size:12pt;color:#ddd;line-height:1.6"><b style="color:#fff">The Kingdom Perspective</b>: Out of Adam and into Christ<br><b style="color:#fff">La Perspectiva del Reino</b>: Fuera de Adán y dentro de Cristo</div></div>
-<div style="position:absolute;left:.8in;bottom:2.55in;display:flex;gap:18px;align-items:flex-end">
-<img src="{A}cover_en.png" style="height:2.6in;box-shadow:0 10px 30px rgba(0,0,0,.6)"><img src="{A}cover_es.png" style="height:2.6in;box-shadow:0 10px 30px rgba(0,0,0,.6)"></div>
+<div style="position:absolute;left:.8in;bottom:2.3in"><img src="{A}covers_pair.jpg" style="height:3.1in;display:block;margin-left:-.27in"></div>
 <div style="position:absolute;left:.8in;right:.8in;bottom:.8in;display:flex;justify-content:space-between;font-size:9pt;color:#aaa;border-top:1px solid #333;padding-top:12px">
 <span>Prepared for <b style="color:#fff">Cameron Garner</b></span><span>Order #948368352</span><span>December 2026</span></div></div>"""
 
@@ -129,7 +128,7 @@ page(f"""<h1>Next steps &amp; <em>recommendations</em></h1><div class=sub>Free a
 <li><b>Track results for 30 days:</b> check your Best Sellers Rank and KDP sales reports before and after; organic changes typically show within 2–4 weeks.</li>
 <li><b>Reviews on the Spanish edition:</b> with 7 ratings it has room to grow. Mention the Spanish edition in your church or ministry networks to gather more honest reviews.</li>
 <li><b>Your devotional:</b> <i>31 Days to a Victorious Mindset</i> would benefit from the same optimization and a refreshed cover. We'll be happy to help whenever you're ready.</li></ul>
-<div style="margin-top:40px;background:#0b0b0b;color:#fff;border-radius:10px;padding:26px 30px;display:flex;align-items:center;gap:26px">
+<div style="margin-top:40px;background:#000;color:#fff;border-radius:10px;padding:26px 30px;display:flex;align-items:center;gap:26px">
 <img src="{A}logo.jpg" style="height:.42in"><div style="font-size:10pt;line-height:1.55;color:#ddd"><b style="color:#fff;font-size:12pt">Thank you, Cameron!</b><br>Your order includes 3 revisions. If you'd like any wording, keyword or design adjusted, just let us know in the Fiverr chat.</div></div>""","Recommendations")
 
 def codepage(lang,title):
